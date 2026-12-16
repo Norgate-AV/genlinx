@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.1](https://github.com/Norgate-AV/genlinx/compare/v3.0.0..v3.0.1) - 2026-12-16
+
+### 🐛 Bug Fixes
+
+- Use Go v3 module path for installs - ([59bfae0](https://github.com/Norgate-AV/genlinx/commit/59bfae046e3b0005e1ad586b6ad0304dace701a4))
+
 ## [3.0.0](https://github.com/Norgate-AV/genlinx/compare/v2.7.0..v3.0.0) - 2026-10-12
 
 ### 🚀 Features
