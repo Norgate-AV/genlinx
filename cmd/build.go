@@ -8,10 +8,10 @@ import (
 	"github.com/fatih/color"
 	"github.com/spf13/cobra"
 
-	"github.com/Norgate-AV/genlinx/internal/compiler"
-	"github.com/Norgate-AV/genlinx/internal/options"
-	"github.com/Norgate-AV/genlinx/internal/prompt"
-	"github.com/Norgate-AV/genlinx/internal/utils"
+	"github.com/Norgate-AV/genlinx/v3/internal/compiler"
+	"github.com/Norgate-AV/genlinx/v3/internal/options"
+	"github.com/Norgate-AV/genlinx/v3/internal/prompt"
+	"github.com/Norgate-AV/genlinx/v3/internal/utils"
 )
 
 var buildCmd = &cobra.Command{

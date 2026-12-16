@@ -13,7 +13,7 @@ import (
 	"github.com/spf13/cobra"
 	"gopkg.in/yaml.v3"
 
-	"github.com/Norgate-AV/genlinx/internal/options"
+	"github.com/Norgate-AV/genlinx/v3/internal/options"
 )
 
 var configCmd = &cobra.Command{

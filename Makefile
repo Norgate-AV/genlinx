@@ -1,7 +1,7 @@
 APP_NAME := genlinx
 BIN_DIR := bin
 
-MODULE := github.com/Norgate-AV/genlinx
+MODULE := github.com/Norgate-AV/genlinx/v3
 
 TARGET := $(APP_NAME)
 ifeq ($(OS),Windows_NT)

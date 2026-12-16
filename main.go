@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/Norgate-AV/genlinx/cmd"
+	"github.com/Norgate-AV/genlinx/v3/cmd"
 )
 
 func main() {

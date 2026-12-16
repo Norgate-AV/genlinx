@@ -6,11 +6,11 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/Norgate-AV/genlinx/internal/apw"
-	"github.com/Norgate-AV/genlinx/internal/cfg"
-	"github.com/Norgate-AV/genlinx/internal/options"
-	"github.com/Norgate-AV/genlinx/internal/prompt"
-	"github.com/Norgate-AV/genlinx/internal/utils"
+	"github.com/Norgate-AV/genlinx/v3/internal/apw"
+	"github.com/Norgate-AV/genlinx/v3/internal/cfg"
+	"github.com/Norgate-AV/genlinx/v3/internal/options"
+	"github.com/Norgate-AV/genlinx/v3/internal/prompt"
+	"github.com/Norgate-AV/genlinx/v3/internal/utils"
 )
 
 var cfgCmd = &cobra.Command{

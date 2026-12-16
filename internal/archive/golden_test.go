@@ -12,7 +12,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/Norgate-AV/genlinx/internal/apw"
+	"github.com/Norgate-AV/genlinx/v3/internal/apw"
 )
 
 // updateGolden overwrites the golden files with the current output when

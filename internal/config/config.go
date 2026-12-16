@@ -1,7 +1,7 @@
 package config
 
 import (
-	"github.com/Norgate-AV/genlinx/internal/utils"
+	"github.com/Norgate-AV/genlinx/v3/internal/utils"
 )
 
 // Config represents the application configuration

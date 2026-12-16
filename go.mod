@@ -1,4 +1,4 @@
-module github.com/Norgate-AV/genlinx
+module github.com/Norgate-AV/genlinx/v3
 
 go 1.26.0
 

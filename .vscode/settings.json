@@ -45,7 +45,7 @@
     },
     "gopls": {
         "ui.semanticTokens": true,
-        "formatting.local": "github.com/Norgate-AV/genlinx"
+        "formatting.local": "github.com/Norgate-AV/genlinx/v3"
     },
     "[go]": {
         "editor.defaultFormatter": "golang.go",

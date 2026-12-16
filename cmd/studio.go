@@ -6,7 +6,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/Norgate-AV/genlinx/internal/studio"
+	"github.com/Norgate-AV/genlinx/v3/internal/studio"
 )
 
 var studioCmd = &cobra.Command{

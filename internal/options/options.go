@@ -8,8 +8,8 @@ import (
 
 	"github.com/spf13/viper"
 
-	"github.com/Norgate-AV/genlinx/internal/config"
-	"github.com/Norgate-AV/genlinx/internal/utils"
+	"github.com/Norgate-AV/genlinx/v3/internal/config"
+	"github.com/Norgate-AV/genlinx/v3/internal/utils"
 )
 
 // ConfigLoadResult wraps a config with loading information

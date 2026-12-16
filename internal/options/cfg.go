@@ -1,7 +1,7 @@
 package options
 
 import (
-	"github.com/Norgate-AV/genlinx/internal/cfg"
+	"github.com/Norgate-AV/genlinx/v3/internal/cfg"
 )
 
 // CfgCLIOptions holds the raw values parsed from the cfg command flags.

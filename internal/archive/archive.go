@@ -13,7 +13,7 @@ import (
 	"github.com/bmatcuk/doublestar/v4"
 	"github.com/fatih/color"
 
-	"github.com/Norgate-AV/genlinx/internal/apw"
+	"github.com/Norgate-AV/genlinx/v3/internal/apw"
 )
 
 // Package-level color instances used by logVerbose and displayZippedFiles.

@@ -11,7 +11,7 @@ import (
 	"github.com/charmbracelet/huh/spinner"
 	"github.com/spf13/cobra"
 
-	"github.com/Norgate-AV/genlinx/internal/find"
+	"github.com/Norgate-AV/genlinx/v3/internal/find"
 )
 
 var findCmd = &cobra.Command{

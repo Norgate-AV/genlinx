@@ -9,11 +9,11 @@ import (
 	"github.com/fatih/color"
 	"github.com/spf13/cobra"
 
-	"github.com/Norgate-AV/genlinx/internal/apw"
-	"github.com/Norgate-AV/genlinx/internal/archive"
-	"github.com/Norgate-AV/genlinx/internal/options"
-	"github.com/Norgate-AV/genlinx/internal/prompt"
-	"github.com/Norgate-AV/genlinx/internal/utils"
+	"github.com/Norgate-AV/genlinx/v3/internal/apw"
+	"github.com/Norgate-AV/genlinx/v3/internal/archive"
+	"github.com/Norgate-AV/genlinx/v3/internal/options"
+	"github.com/Norgate-AV/genlinx/v3/internal/prompt"
+	"github.com/Norgate-AV/genlinx/v3/internal/utils"
 )
 
 var archiveCmd = &cobra.Command{

@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/suite"
 
-	"github.com/Norgate-AV/genlinx/internal/studio"
+	"github.com/Norgate-AV/genlinx/v3/internal/studio"
 )
 
 // ---------------------------------------------------------------------------

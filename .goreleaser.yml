@@ -18,9 +18,9 @@ builds:
       - arm64
     ldflags:
       - -s -w -extldflags=-static
-      - -X 'github.com/Norgate-AV/genlinx/internal/version.Version={{ .Version }}'
-      - -X 'github.com/Norgate-AV/genlinx/internal/version.GitCommit={{ .Commit }}'
-      - -X 'github.com/Norgate-AV/genlinx/internal/version.BuildDate={{ .Date }}'
+      - -X 'github.com/Norgate-AV/genlinx/v3/internal/version.Version={{ .Version }}'
+      - -X 'github.com/Norgate-AV/genlinx/v3/internal/version.GitCommit={{ .Commit }}'
+      - -X 'github.com/Norgate-AV/genlinx/v3/internal/version.BuildDate={{ .Date }}'
     flags:
       - -trimpath
 

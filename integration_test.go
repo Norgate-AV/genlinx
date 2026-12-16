@@ -11,10 +11,10 @@ import (
 	"github.com/stretchr/testify/require"
 	"github.com/stretchr/testify/suite"
 
-	"github.com/Norgate-AV/genlinx/internal/apw"
-	archivepkg "github.com/Norgate-AV/genlinx/internal/archive"
-	cfgpkg "github.com/Norgate-AV/genlinx/internal/cfg"
-	"github.com/Norgate-AV/genlinx/internal/options"
+	"github.com/Norgate-AV/genlinx/v3/internal/apw"
+	archivepkg "github.com/Norgate-AV/genlinx/v3/internal/archive"
+	cfgpkg "github.com/Norgate-AV/genlinx/v3/internal/cfg"
+	"github.com/Norgate-AV/genlinx/v3/internal/options"
 )
 
 // ---------------------------------------------------------------------------

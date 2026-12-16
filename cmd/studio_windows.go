@@ -14,8 +14,8 @@ import (
 	"github.com/olekukonko/tablewriter/tw"
 	"github.com/spf13/cobra"
 
-	"github.com/Norgate-AV/genlinx/internal/prompt"
-	"github.com/Norgate-AV/genlinx/internal/studio"
+	"github.com/Norgate-AV/genlinx/v3/internal/prompt"
+	"github.com/Norgate-AV/genlinx/v3/internal/studio"
 )
 
 func studioBackupRunE(cmd *cobra.Command, _ []string) error {

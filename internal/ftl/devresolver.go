@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Norgate-AV/genlinx/internal/apw"
+	"github.com/Norgate-AV/genlinx/v3/internal/apw"
 )
 
 // DPS is a NetLinx device:port:system address triple.

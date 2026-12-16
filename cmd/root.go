@@ -7,8 +7,8 @@ import (
 	"github.com/damienbutt/figlet"
 	"github.com/spf13/cobra"
 
-	"github.com/Norgate-AV/genlinx/internal/meta"
-	"github.com/Norgate-AV/genlinx/internal/version"
+	"github.com/Norgate-AV/genlinx/v3/internal/meta"
+	"github.com/Norgate-AV/genlinx/v3/internal/version"
 )
 
 // const AppName = "genlinx"

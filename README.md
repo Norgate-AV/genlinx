@@ -54,7 +54,7 @@ A CLI utility for Netlinx projects 🚀🚀🚀
 ### Go install
 
 ```bash
-go install github.com/Norgate-AV/genlinx@latest
+go install github.com/Norgate-AV/genlinx/v3@latest
 ```
 
 ### Direct download
@@ -362,14 +362,14 @@ The precedence of the configuration options is as follows:
 
 ### Installation change
 
-v2 was distributed via npm. v3 is a pure Go binary — it is no longer published to npm. Uninstall the old package and install v3 via `go install` or by downloading a pre-built binary from the [releases page](https://github.com/Norgate-AV/genlinx/releases).
+v2 was distributed via npm. v3 is a pure Go binary and is no longer published to npm. Uninstall the old package, then install v3 with Go or download a pre-built binary from the [releases page](https://github.com/Norgate-AV/genlinx/releases). The Go module path includes `/v3`, as required for Go modules at major version 3.
 
 ```bash
 npm uninstall -g @norgate-av/genlinx
 ```
 
 ```bash
-go install github.com/Norgate-AV/genlinx@latest
+go install github.com/Norgate-AV/genlinx/v3@latest
 ```
 
 ### Configuration changes
